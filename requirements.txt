@@ -1,0 +1,2 @@
+# Needed by scripts/aim only. scripts/cars uses the standard library alone.
+pdfplumber==0.11.11

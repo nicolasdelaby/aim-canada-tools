@@ -1,0 +1,20 @@
+# Everything that changes with the edition or the language lives here, not in the code.
+
+edition = "2026-2"
+effective = "2026-10-01"
+title = "Transport Canada Aeronautical Information Manual (TC AIM) — TP 14371"
+
+# Part codes used for folders and file names, in both languages.
+parts = ["GEN", "AGA", "COM", "MET", "RAC", "NAT", "SAR", "MAP", "LRA", "AIR", "RPA"]
+
+[lang.en]
+pdf = "sources/aim/2026-2/aim-2026-2_access_en.pdf"
+url = "https://tc.canada.ca/sites/default/files/2026-10/aim-2026-2_access_en.pdf"
+notice = "Unofficial copy of TC AIM {edition} (effective {effective}). Only the edition published by Transport Canada is authoritative."
+
+[lang.fr]
+pdf = "sources/aim/2026-2/aim-2026-2_access_fr.pdf"
+url = "https://tc.canada.ca/sites/default/files/2026-10/aim-2026-2_access_fr.pdf"
+notice = "Copie non officielle de l'AIM de TC {edition} (en vigueur le {effective}). Seule l'édition publiée par Transports Canada fait foi."
+# Part codes that differ in this language, mapped to the common code.
+part_alias = { ATP = "RPA" }
